@@ -3,9 +3,10 @@
   "gd": { "win": "2.2091" },
   "id": "kcamera.webcam",
   "name": "Kcamera",
-  "version": "v1.4.0",
+  "version": "v1.4.1",
   "developer": "Kadafi",
   "description": "Shows a configurable webcam preview while playing Geometry Dash.",
+  "repository": "https://github.com/hbgnmkl-ship-it/kcamera-geode",
   "tags": ["utility", "interface"],
   "settings": {
     "camera-enabled": {
