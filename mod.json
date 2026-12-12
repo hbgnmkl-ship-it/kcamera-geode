@@ -1,0 +1,81 @@
+{
+  "geode": "6.0.0",
+  "gd": { "win": "2.2091" },
+  "id": "kcamera.webcam",
+  "name": "Kcamera",
+  "version": "v1.4.0",
+  "developer": "Kadafi",
+  "description": "Shows a configurable webcam preview while playing Geometry Dash.",
+  "tags": ["utility", "interface"],
+  "settings": {
+    "camera-enabled": {
+      "type": "bool",
+      "name": "Show camera while playing",
+      "description": "Turn the webcam preview on when a level is open. You can also toggle it from the pause screen.",
+      "default": false
+    },
+    "camera-index": {
+      "type": "int",
+      "name": "Camera number",
+      "description": "Select a camera by its Windows order (0 is the first camera found). Turn Kcamera off and on after changing this.",
+      "default": 0,
+      "min": 0,
+      "max": 7,
+      "control": { "slider": true, "arrows": true, "input": true }
+    },
+    "camera-resolution": {
+      "type": "int",
+      "name": "Camera output resolution",
+      "description": "Choose the webcam picture size. Higher resolutions use more CPU.",
+      "default": 0,
+      "min": 0,
+      "max": 2,
+      "control": { "arrows": true }
+    },
+    "output-format": {
+      "type": "int",
+      "name": "Camera output format",
+      "description": "Auto tries any supported raw format. Pick a specific format if the camera has trouble starting.",
+      "default": 0,
+      "min": 0,
+      "max": 5,
+      "control": { "slider": true, "arrows": true, "input": true }
+    },
+    "preview-fps": {
+      "type": "int",
+      "name": "Preview frame rate",
+      "description": "Maximum preview refresh rate. Camera reading happens in the background so it does not cap game FPS.",
+      "default": 15,
+      "min": 5,
+      "max": 30,
+      "control": { "slider": true, "arrows": true, "input": true }
+    },
+    "preview-size": {
+      "type": "int",
+      "name": "Preview width (%)",
+      "description": "Set the webcam preview width as a percentage of the screen.",
+      "default": 20,
+      "min": 10,
+      "max": 50,
+      "control": { "slider": true, "arrows": true, "input": true }
+    },
+    "position-x": {
+      "type": "int",
+      "name": "Horizontal position (%)",
+      "description": "Move the preview from left (0) to right (100).",
+      "default": 88,
+      "min": 0,
+      "max": 100,
+      "control": { "slider": true, "arrows": true, "input": true }
+    },
+    "position-y": {
+      "type": "int",
+      "name": "Vertical position (%)",
+      "description": "Move the preview from bottom (0) to top (100).",
+      "default": 5,
+      "min": 0,
+      "max": 100,
+      "control": { "slider": true, "arrows": true, "input": true }
+    }
+  }
+}
